@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>気仙沼ゲストハウス架け橋｜気仙沼市の一軒家ゲストハウス</title>
+<meta name="description" content="宮城県気仙沼市長磯前林の一軒家「気仙沼ゲストハウス架け橋」。全プランに、みんなで囲むよるごはんが付きます。男女別ドミトリーは1泊6,000円、和室は1名様から貸切6,800円。ご予約は電話で、お問い合わせはメールでどうぞ。">
+<meta property="og:title" content="気仙沼ゲストハウス架け橋｜気仙沼市の一軒家ゲストハウス">
+<meta property="og:description" content="ひとりで来ても、気仙沼に囲む食卓がある。全プランによるごはんが付く、一軒家の宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1614104030967-5ca61a54247b?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.42">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23382416'/%3E%3Ctext x='32' y='45' font-size='36' font-weight='700' text-anchor='middle' fill='%23eef7fb' font-family='sans-serif'%3E架%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Maru+Gothic:wght@500;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "気仙沼ゲストハウス架け橋",
+  "address": { "@type": "PostalAddress", "postalCode": "988-0224", "addressRegion": "宮城県", "addressLocality": "気仙沼市", "streetAddress": "長磯前林55番地3" },
+  "telephone": "0226-25-7739",
+  "email": "info@kakehashi0311.com"
+}
+</script>
+<style>
+:root {
+  /* 色：空色・木の家の焦茶・柿色（柿色はボタンだけ） */
+  --sky: #eef7fb;
+  --sky-deep: #d5e7ef;
+  --wood: #382416;
+  --wood-soft: #6b5241;
+  --accent: #b5451f;
+  --line: rgba(56, 36, 22, .26);
+  --line-inv: rgba(238, 247, 251, .28);
+  /* 文字 */
+  --round: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-l: 32px;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-b: 16px;
+  --fs-n: 12px;
+  /* 余白・角・橋の反り */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 12px;
+  --curve: 32px;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--sky); color: var(--wood); font: 400 var(--fs-b)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; text-wrap: pretty; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--round); font-weight: 700; line-height: 1.4; }
+svg { display: block; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: #5a4231; filter: saturate(.88) contrast(1.04) sepia(.1); }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.dark { background: var(--wood); color: var(--sky); --line: var(--line-inv); border-radius: 50% / var(--curve); }
+.phrase { display: inline-block; }
+.label { margin-bottom: 16px; font: 500 var(--fs-n)/1.4 var(--round); letter-spacing: .24em; }
+.title { font-size: var(--fs-h); letter-spacing: .08em; }
+.photo { overflow: hidden; border-radius: var(--radius); }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 15枚の布の橋 */
+.cloth { position: absolute; width: 0; height: 0; }
+.arch { width: 100%; height: auto; overflow: visible; }
+.hero .arch g { animation: patch .6s ease calc(.2s + var(--i) * .06s) both; }
+@keyframes patch { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* ボタン */
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 4px; border: 1px solid currentColor; border-radius: var(--radius); font-size: 14px; font-weight: 500; line-height: 1.4; text-align: center; text-decoration: none; white-space: nowrap; transition: opacity .3s ease; }
+.button:hover { opacity: .84; }
+.button-main { border-color: var(--accent); background: var(--accent); color: #fff; }
+
+/* ヘッダー */
+.header { position: absolute; z-index: 3; inset: 0 0 auto; color: var(--sky); }
+.header-inner { display: flex; align-items: center; min-height: 64px; }
+.brand { font: 500 14px/1.4 var(--round); letter-spacing: .12em; }
+
+/* ファーストビュー：鍋を囲む食卓に、布の橋を架ける */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--wood); color: var(--sky); }
+.hero-photo { position: absolute; inset: 0 0 28%; overflow: hidden; }
+.hero-photo img { object-position: 48% 50%; animation: zoom 20s ease-out both; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(56, 36, 22, .92), rgba(56, 36, 22, .3) 20%, rgba(56, 36, 22, .1) 36%, rgba(56, 36, 22, .72) 66%, var(--wood)); }
+.hero-inner { position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 88px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); text-align: center; }
+.sign { width: 100%; max-width: 320px; margin: 0 auto; }
+.hero-name { margin-top: -104px; }
+.hero-name small { display: block; font-size: 15px; font-weight: 700; letter-spacing: .1em; }
+.hero-name span { display: block; margin-right: -.12em; font-size: 68px; letter-spacing: .12em; line-height: 1.2; }
+.hero-copy { margin-top: 16px; font: 700 22px/1.5 var(--round); letter-spacing: .06em; }
+.hero-copy .phrase, .final-title .phrase { white-space: nowrap; }
+.hero-sub { margin: 8px 0 24px; }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* 選ばれる理由 */
+.reason-grid { margin-top: 40px; }
+.wide { aspect-ratio: 3 / 2; }
+.reasons { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.reason { display: grid; grid-template-columns: 64px 1fr; padding: 32px 0; border-top: 1px solid var(--line); }
+.reason-number { font: 500 var(--fs-l)/1 var(--round); }
+.reason h3 { font-size: var(--fs-s); letter-spacing: .06em; }
+.reason p { margin-top: 8px; }
+
+/* 部屋と過ごし方 */
+.capacity { position: relative; max-width: 800px; margin: 64px auto 0; }
+.capacity-text { position: absolute; inset: auto 0 0; text-align: center; font-family: var(--round); font-weight: 500; line-height: 1.4; }
+.capacity-text span { display: block; }
+.capacity-text b { margin: 0 4px 0 20px; font-size: 72px; font-weight: 700; line-height: 1; }
+.key { display: grid; grid-template-columns: 1fr 1fr; max-width: 800px; margin: 40px auto 0; border-bottom: 1px solid var(--line); }
+.key li { display: flex; align-items: center; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); line-height: 1.5; }
+.key i { flex: none; width: 16px; height: 24px; border-radius: 2px; background: var(--patch); transform: rotate(-4deg); }
+.rooms { display: grid; gap: 64px; margin-top: 64px; }
+.room-photo { aspect-ratio: 4 / 3; margin: 0 calc(var(--pad) * -1); border-radius: 0; }
+.room h3 { margin-top: 24px; font-size: var(--fs-s); letter-spacing: .06em; }
+.room p { margin-top: 8px; }
+.room-notes { display: grid; margin-top: 64px; border-bottom: 1px solid var(--line); }
+.room-notes li { padding: 16px 0; border-top: 1px solid var(--line); }
+
+/* よるごはん */
+.dinner-photos { position: relative; margin: 0 0 40px; padding-bottom: 96px; }
+.dinner-main { aspect-ratio: 4 / 3; margin: 0 calc(var(--pad) * -1); border-radius: 0; }
+.dinner-sub { position: absolute; right: 0; bottom: 0; width: 44%; aspect-ratio: 3 / 4; border: 8px solid var(--sky); border-radius: 20px; }
+.dinner-sub img { border-radius: var(--radius); }
+.dinner-name { position: absolute; left: 0; bottom: 8px; max-width: 50%; font: 500 16px/1.6 var(--round); letter-spacing: .06em; }
+.dinner-text p { margin-top: 24px; }
+.dinner-text p + p { margin-top: 8px; }
+.sake { margin-top: 40px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sake h3 { font-size: var(--fs-s); }
+.sake p { margin-top: 8px; }
+
+/* 料金 */
+.price { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.price-row { padding: 32px 0; border-top: 1px solid var(--line); }
+.price h3 { font-size: var(--fs-s); letter-spacing: .06em; }
+.price-row > p { margin-top: 8px; }
+.price dl { margin-top: 16px; }
+.price dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 8px 0; }
+.price dd { font-family: var(--round); white-space: nowrap; }
+.price b { margin-right: 4px; font-size: 32px; font-weight: 700; line-height: 1.2; letter-spacing: .02em; }
+.price-note { margin-top: 24px; }
+
+/* アクセス */
+.access-grid { display: grid; gap: 40px; margin-top: 40px; }
+.access-grid > * { min-width: 0; }
+.facts { align-self: start; border-bottom: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 80px 1fr; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); }
+.facts dt { font-weight: 500; }
+.facts .link { margin: -8px 0; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: var(--sky-deep); filter: saturate(.7) sepia(.08); }
+.map .link { margin: 8px var(--pad) 0; }
+
+/* よくある質問 */
+.faq { background: var(--sky-deep); padding-bottom: calc(var(--section) + var(--curve)); }
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: 700 18px/1.6 var(--round); letter-spacing: .04em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 2px; background: currentColor; transition: transform .3s ease; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 32px 24px 0; }
+
+/* 最終CTA：暮れていく入り江 */
+.final { position: relative; overflow: hidden; margin-top: calc(var(--curve) * -1); padding: 120px 0; border-radius: 50% 50% 0 0 / var(--curve) var(--curve) 0 0; background: var(--wood); color: var(--sky); text-align: center; }
+.final-photo { position: absolute; inset: 0; }
+.final-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(56, 36, 22, .5), rgba(56, 36, 22, .66) 50%, rgba(56, 36, 22, .9)); }
+.final .wrap { position: relative; }
+.final .arch { max-width: 200px; margin: 0 auto; }
+.final-title { margin-top: 24px; font-size: 24px; letter-spacing: .08em; line-height: 1.7; }
+.final-text { margin: 24px 0 40px; }
+.final .buttons { grid-template-columns: 1fr; gap: 16px; max-width: 720px; margin: 0 auto; }
+.final .button { min-height: 72px; font-size: 18px; }
+
+/* フッター */
+.footer { padding: 64px 0 40px; }
+.footer-name { margin-bottom: 16px; font: 700 var(--fs-s)/1.4 var(--round); letter-spacing: .08em; }
+.footer .note { margin-top: 24px; font-size: var(--fs-n); }
+.footer .credit { margin-top: 40px; color: var(--wood-soft); font-size: 11px; }
+
+/* 固定バー（スマホだけ。ファーストビューを過ぎてから出す） */
+.fixed-bar { position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom); background: var(--accent); transition: transform .3s ease, visibility .3s; }
+.js .fixed-bar:not(.is-shown) { visibility: hidden; transform: translateY(100%); }
+.fixed-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); color: #fff; font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.fixed-bar a:focus-visible { outline-offset: -8px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 374px) {
+  .hero-copy { font-size: 19px; }
+  .buttons .button { font-size: 13px; }
+  .final-title { font-size: 21px; }
+}
+@media (min-width: 768px) {
+  :root { --fs-l: 40px; --fs-h: 32px; --fs-s: 24px; --pad: 40px; --section: 136px; --curve: 80px; }
+  body { padding-bottom: 0; }
+  .fixed-bar { display: none; }
+  .button { font-size: 16px; }
+  .brand { font-size: 16px; }
+  .header-inner { min-height: 88px; }
+  .hero-photo { inset: 0; }
+  .hero-photo::after { background: radial-gradient(ellipse 60% 60% at 50% 66%, rgba(56, 36, 22, .78), rgba(56, 36, 22, .6) 50%, rgba(56, 36, 22, 0)), linear-gradient(to bottom, rgba(56, 36, 22, .92), rgba(56, 36, 22, .06) 26%, rgba(56, 36, 22, .1) 60%, rgba(56, 36, 22, .7)); }
+  .hero-inner { padding-bottom: 56px; }
+  .sign { max-width: 640px; }
+  .hero-name { margin-top: -176px; }
+  .hero-name small { font-size: 24px; }
+  .hero-name span { font-size: 128px; }
+  .hero-copy { margin-top: 24px; font-size: 32px; }
+  .hero .buttons { width: 100%; max-width: 560px; margin: 0 auto; gap: 16px; }
+  .reason-grid { margin-top: 64px; }
+  .reason { grid-template-columns: 96px 1fr; }
+  .capacity-text b { margin: 0 8px 0 32px; font-size: 160px; }
+  .capacity-text { font-size: 24px; }
+  .key { grid-template-columns: repeat(4, 1fr); margin-top: 64px; }
+  .key li { justify-content: center; }
+  .rooms { grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 96px; }
+  .room + .room { margin-top: 64px; }
+  .room-photo { margin: 0; border-radius: var(--radius); }
+  .room-notes { grid-template-columns: 1fr 1fr; gap: 0 40px; border-bottom: 0; }
+  .room-notes li { padding: 24px 0; }
+  .dinner-photos { padding-bottom: 120px; margin-bottom: 64px; }
+  .dinner-main { width: 80%; margin: 0; border-radius: var(--radius); }
+  .dinner-sub { width: 36%; }
+  .dinner-name { bottom: 24px; font-size: 24px; max-width: 60%; }
+  .price { margin-top: 64px; }
+  .price-row { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 0 64px; padding: 40px 0; }
+  .price-row dl { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; }
+  .price b { font-size: 40px; }
+  .map { margin: 0; }
+  .map iframe { border-radius: var(--radius); }
+  .map .link { margin: 8px 0 0; }
+  .final { padding: 160px 0; }
+  .final .arch { max-width: 280px; }
+  .final-title { margin-top: 40px; font-size: 40px; }
+  .final .buttons { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1024px) {
+  .reason-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: stretch; }
+  .reason-grid .wide { aspect-ratio: auto; min-height: 100%; }
+  .reasons { margin-top: 0; }
+  .dinner { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: center; }
+  .dinner-photos { margin-bottom: 0; }
+  .access-grid { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 64px; }
+  .faq-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- 布の柄（橋の絵で使う） -->
+<svg class="cloth" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="cloth0" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M7 3v8M3 7h8" stroke="#382416" stroke-opacity=".4" stroke-width="1.6"/></pattern>
+    <pattern id="cloth1" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M2 0v10" stroke="#382416" stroke-opacity=".26" stroke-width="2.4"/></pattern>
+    <pattern id="cloth2" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#382416" fill-opacity=".34"/><circle cx="11" cy="11" r="2" fill="#382416" fill-opacity=".34"/></pattern>
+    <pattern id="cloth3" width="18" height="10" patternUnits="userSpaceOnUse"><path d="M0 7q4.500-6 9 0t9 0" fill="none" stroke="#382416" stroke-opacity=".34" stroke-width="1.6"/></pattern>
+  </defs>
+</svg>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="wrap header-inner">
+    <p class="brand">気仙沼ゲストハウス架け橋</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <div class="hero-photo"><img src="https://images.unsplash.com/photo-1614104030967-5ca61a54247b?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.42" srcset="https://images.unsplash.com/photo-1614104030967-5ca61a54247b?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.42 800w, https://images.unsplash.com/photo-1614104030967-5ca61a54247b?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.48&amp;fp-y=.42 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1200" alt="大きな鍋を真ん中に、肉や野菜の皿がぐるりと並ぶ食卓" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1602273660127-a0000560a4c1?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap hero-inner">
+    <div class="sign">
+      <svg class="arch" viewBox="0 0 1000 458" aria-hidden="true">
+        <g style="--i:0"><path fill="#cfe4ec" d="M15 445Q14 405 23 367L85 377Q75 411 76 444z"/><path fill="url(#cloth0)" d="M15 445Q14 405 23 367L85 377Q75 411 76 444z"/></g>
+        <g style="--i:1"><path fill="#fbf3e4" d="M28 358Q35 316 53 276L115 303Q94 335 81 370z"/><path fill="url(#cloth1)" d="M28 358Q35 316 53 276L115 303Q94 335 81 370z"/></g>
+        <g style="--i:2"><path fill="#d9a877" d="M61 275Q77 234 104 202L151 232Q130 265 110 295z"/><path fill="url(#cloth2)" d="M61 275Q77 234 104 202L151 232Q130 265 110 295z"/></g>
+        <g style="--i:3"><path fill="#cfe4ec" d="M109 191Q137 160 173 131L216 182Q183 202 161 232z"/><path fill="url(#cloth3)" d="M109 191Q137 160 173 131L216 182Q183 202 161 232z"/></g>
+        <g style="--i:4"><path fill="#a9775a" d="M180 129Q213 100 252 78L285 140Q249 150 219 177z"/><path fill="url(#cloth0)" d="M180 129Q213 100 252 78L285 140Q249 150 219 177z"/></g>
+        <g style="--i:5"><path fill="#fbf3e4" d="M261 73Q301 54 345 38L363 101Q326 111 289 129z"/><path fill="url(#cloth1)" d="M261 73Q301 54 345 38L363 101Q326 111 289 129z"/></g>
+        <g style="--i:6"><path fill="#cfe4ec" d="M353 44Q398 26 447 20L449 84Q411 87 370 99z"/><path fill="url(#cloth2)" d="M353 44Q398 26 447 20L449 84Q411 87 370 99z"/></g>
+        <g style="--i:7"><path fill="#d9a877" d="M457 23Q500 17 545 20L543 82Q500 79 457 87z"/><path fill="url(#cloth3)" d="M457 23Q500 17 545 20L543 82Q500 79 457 87z"/></g>
+        <g style="--i:8"><path fill="#fbf3e4" d="M558 21Q602 26 649 36L626 95Q589 87 548 84z"/><path fill="url(#cloth0)" d="M558 21Q602 26 649 36L626 95Q589 87 548 84z"/></g>
+        <g style="--i:9"><path fill="#a9775a" d="M656 45Q699 54 740 78L711 130Q674 111 638 99z"/><path fill="url(#cloth1)" d="M656 45Q699 54 740 78L711 130Q674 111 638 99z"/></g>
+        <g style="--i:10"><path fill="#cfe4ec" d="M743 81Q787 100 820 131L783 174Q751 150 713 134z"/><path fill="url(#cloth2)" d="M743 81Q787 100 820 131L783 174Q751 150 713 134z"/></g>
+        <g style="--i:11"><path fill="#fbf3e4" d="M827 138Q863 160 893 194L841 228Q817 202 791 176z"/><path fill="url(#cloth3)" d="M827 138Q863 160 893 194L841 228Q817 202 791 176z"/></g>
+        <g style="--i:12"><path fill="#d9a877" d="M897 203Q923 233 942 273L886 297Q870 264 844 234z"/><path fill="url(#cloth0)" d="M897 203Q923 233 942 273L886 297Q870 264 844 234z"/></g>
+        <g style="--i:13"><path fill="#cfe4ec" d="M942 280Q965 316 978 357L910 368Q906 335 893 304z"/><path fill="url(#cloth1)" d="M942 280Q965 316 978 357L910 368Q906 335 893 304z"/></g>
+        <g style="--i:14"><path fill="#fbf3e4" d="M972 364Q986 405 981 447L923 444Q925 411 920 377z"/><path fill="url(#cloth2)" d="M972 364Q986 405 981 447L923 444Q925 411 920 377z"/></g>
+      </svg>
+    </div>
+    <h1 class="hero-name"><small>気仙沼ゲストハウス</small><span>架け橋</span></h1>
+    <p class="hero-copy"><span class="phrase">ひとりで来ても、</span><span class="phrase">気仙沼に囲む食卓がある。</span></p>
+    <p class="hero-sub"><span class="phrase">宮城県気仙沼市長磯前林の、一軒家です。</span><span class="phrase">旅人も地元の人も、よるごはんを囲みます。</span></p>
+    <div class="buttons">
+      <a class="button button-main" href="tel:0226257739">電話で予約する</a>
+      <a class="button" href="mailto:info@kakehashi0311.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section" aria-labelledby="reason-title">
+  <div class="wrap">
+    <p class="label" lang="en">REASON</p>
+    <h2 class="title" id="reason-title"><span class="phrase">夕食が付く。</span><span class="phrase">だから、話がはじまる</span></h2>
+    <div class="reason-grid">
+      <div class="photo wide"><img src="https://images.unsplash.com/photo-1761587412860-222f6ce02f82?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1761587412860-222f6ce02f82?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1761587412860-222f6ce02f82?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 50vw, 100vw" width="1200" height="800" alt="朝の光が入る台所と、花を飾った木の食卓" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1713970901067-210e565f4f8d?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+      <div class="reasons">
+        <article class="reason fade">
+          <span class="reason-number">01</span>
+          <div>
+            <h3>みんなで囲む<span class="phrase">「よるごはん」</span></h3>
+            <p>夕食は全プランに付きます。泊まる人もスタッフも地元の人も、同じ食卓を囲みます。</p>
+          </div>
+        </article>
+        <article class="reason fade" style="--delay:.1s">
+          <span class="reason-number">02</span>
+          <div>
+            <h3>旅人と地元の人が<span class="phrase">交わる家</span></h3>
+            <p>はじまりは、震災ボランティアの宿泊拠点でした。いまは旅人も移住者も、自然体で過ごす一軒家です。</p>
+          </div>
+        </article>
+        <article class="reason fade" style="--delay:.2s">
+          <span class="reason-number">03</span>
+          <div>
+            <h3>泊まる前に、<span class="phrase">料金がわかる</span></h3>
+            <p>1泊とよるごはんの料金を、部屋ごとに決めています。連泊割があり、貸切の予約も承ります。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 部屋と過ごし方 -->
+<section class="section dark" aria-labelledby="rooms-title">
+  <div class="wrap">
+    <p class="label" lang="en">ROOMS</p>
+    <h2 class="title" id="rooms-title"><span class="phrase">全4室、15名まで。</span><span class="phrase">顔を覚えて帰れる大きさ</span></h2>
+    <div class="capacity fade">
+      <svg class="arch" viewBox="0 0 1000 448" role="img" aria-label="15枚の布でできた橋。4人部屋、6人部屋、2名の和室、3名の和室を、布の枚数で表した図">
+        <g style="--i:0"><path fill="#cfe4ec" d="M15 436Q13 398 22 363L106 377Q97 406 98 435z"/><path fill="url(#cloth0)" d="M15 436Q13 398 22 363L106 377Q97 406 98 435z"/></g>
+        <g style="--i:1"><path fill="#cfe4ec" d="M27 354Q33 315 50 277L133 311Q113 340 101 370z"/><path fill="url(#cloth1)" d="M27 354Q33 315 50 277L133 311Q113 340 101 370z"/></g>
+        <g style="--i:2"><path fill="#cfe4ec" d="M58 276Q71 237 97 207L163 248Q145 277 127 304z"/><path fill="url(#cloth2)" d="M58 276Q71 237 97 207L163 248Q145 277 127 304z"/></g>
+        <g style="--i:3"><path fill="#cfe4ec" d="M101 196Q126 167 160 139L221 204Q191 221 172 248z"/><path fill="url(#cloth3)" d="M101 196Q126 167 160 139L221 204Q191 221 172 248z"/></g>
+        <g style="--i:4"><path fill="#fbf3e4" d="M183 124Q214 97 252 76L296 157Q263 165 237 189z"/><path fill="url(#cloth0)" d="M183 124Q214 97 252 76L296 157Q263 165 237 189z"/></g>
+        <g style="--i:5"><path fill="#fbf3e4" d="M261 71Q299 54 341 39L367 122Q334 131 300 147z"/><path fill="url(#cloth1)" d="M261 71Q299 54 341 39L367 122Q334 131 300 147z"/></g>
+        <g style="--i:6"><path fill="#fbf3e4" d="M349 44Q392 27 438 20L444 107Q410 109 373 120z"/><path fill="url(#cloth2)" d="M349 44Q392 27 438 20L444 107Q410 109 373 120z"/></g>
+        <g style="--i:7"><path fill="#fbf3e4" d="M448 24Q489 17 531 19L530 103Q491 101 452 109z"/><path fill="url(#cloth3)" d="M448 24Q489 17 531 19L530 103Q491 101 452 109z"/></g>
+        <g style="--i:8"><path fill="#fbf3e4" d="M545 19Q587 24 632 31L606 112Q572 106 535 105z"/><path fill="url(#cloth0)" d="M545 19Q587 24 632 31L606 112Q572 106 535 105z"/></g>
+        <g style="--i:9"><path fill="#fbf3e4" d="M639 40Q681 47 721 67L684 140Q650 125 617 116z"/><path fill="url(#cloth1)" d="M639 40Q681 47 721 67L684 140Q650 125 617 116z"/></g>
+        <g style="--i:10"><path fill="#d9a877" d="M743 80Q786 97 817 126L766 186Q737 165 702 151z"/><path fill="url(#cloth2)" d="M743 80Q786 97 817 126L766 186Q737 165 702 151z"/></g>
+        <g style="--i:11"><path fill="#d9a877" d="M824 133Q859 153 888 183L819 233Q797 210 774 187z"/><path fill="url(#cloth3)" d="M824 133Q859 153 888 183L819 233Q797 210 774 187z"/></g>
+        <g style="--i:12"><path fill="#a9775a" d="M904 208Q929 237 945 274L869 306Q855 277 832 251z"/><path fill="url(#cloth0)" d="M904 208Q929 237 945 274L869 306Q855 277 832 251z"/></g>
+        <g style="--i:13"><path fill="#a9775a" d="M946 281Q967 315 979 353L889 368Q887 340 876 312z"/><path fill="url(#cloth1)" d="M946 281Q967 315 979 353L889 368Q887 340 876 312z"/></g>
+        <g style="--i:14"><path fill="#a9775a" d="M973 360Q987 398 981 437L901 435Q903 406 899 376z"/><path fill="url(#cloth2)" d="M973 360Q987 398 981 437L901 435Q903 406 899 376z"/></g>
+      </svg>
+      <p class="capacity-text"><span>定員</span><b>15</b>名</p>
+    </div>
+    <ul class="key">
+      <li><i style="--patch:#cfe4ec"></i><span>ドミトリー<br>4人部屋</span></li>
+      <li><i style="--patch:#fbf3e4"></i><span>ドミトリー<br>6人部屋</span></li>
+      <li><i style="--patch:#d9a877"></i><span>和室<br>定員2名</span></li>
+      <li><i style="--patch:#a9775a"></i><span>和室<br>定員3名</span></li>
+    </ul>
+    <div class="rooms">
+      <article class="room fade">
+        <div class="photo room-photo"><img src="https://images.unsplash.com/photo-1520277739336-7bf67edfa768?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1520277739336-7bf67edfa768?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1520277739336-7bf67edfa768?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 520px, 100vw" width="1200" height="900" alt="木の二段ベッドが並び、寝床ごとにカーテンが下がる部屋" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1709805619372-40de3f158e83?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3>男女別ドミトリー</h3>
+        <p>二段ベッドの部屋が2室あります。どのベッドにも、カーテンと読書灯が付いています。コンセントと小物置きも、ベッドごとにあります。</p>
+      </article>
+      <article class="room fade" style="--delay:.1s">
+        <div class="photo room-photo"><img src="https://images.unsplash.com/photo-1652419675255-ac6cae81558a?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1652419675255-ac6cae81558a?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1652419675255-ac6cae81558a?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 520px, 100vw" width="1200" height="900" alt="障子越しのやわらかな光が届く、畳の部屋と座卓" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1730787056513-66090abd076d?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3>和室（個室）</h3>
+        <p>畳の部屋が2室あります。1名様から、お部屋を貸切で使えます。</p>
+      </article>
+    </div>
+    <ul class="room-notes">
+      <li>貸切の予約も承ります。<span class="phrase">まずはお問い合わせください。</span></li>
+      <li>1カ月以上の滞在には、市内のシェアハウスを案内しています。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- よるごはん -->
+<section class="section" aria-labelledby="dinner-title">
+  <div class="wrap dinner">
+    <div class="dinner-photos">
+      <div class="photo dinner-main"><img src="https://images.unsplash.com/photo-1534256958597-7fe685cbd745?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1534256958597-7fe685cbd745?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1534256958597-7fe685cbd745?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 640px, 100vw" width="1200" height="900" alt="氷の上に盛り合わせた、まぐろや貝、たこの刺身" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1602273660127-a0000560a4c1?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+      <div class="photo dinner-sub"><img src="https://images.unsplash.com/photo-1713970901067-210e565f4f8d?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1713970901067-210e565f4f8d?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop 800w" sizes="(min-width:768px) 320px, 56vw" width="800" height="1067" alt="木の食卓に置いた冷ややっこと、2つのグラス" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1611518040286-9af8ba97ab46?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop'"></div>
+      <p class="dinner-name">みんなで架け橋<br>よるごはん</p>
+    </div>
+    <div class="dinner-text">
+      <p class="label" lang="en" style="margin-top:0">DINNER</p>
+      <h2 class="title" id="dinner-title"><span class="phrase">「いただきます」から、</span><span class="phrase">知り合いになる</span></h2>
+      <p>架け橋には、素泊まりプランがありません。みんなでごはんを食べる時間を、大切にしているからです。</p>
+      <p>朝食の提供はありません。</p>
+      <div class="sake">
+        <h3>3種の地酒飲み比べ</h3>
+        <p>気仙沼のおつまみ付きで、<span class="phrase">宿泊料金に+1,500円です。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 料金 -->
+<section class="section dark" aria-labelledby="price-title">
+  <div class="wrap">
+    <p class="label" lang="en">PRICE</p>
+    <h2 class="title" id="price-title"><span class="phrase">1泊とよるごはんで、</span><span class="phrase">6,000円から</span></h2>
+    <div class="price">
+      <div class="price-row">
+        <h3>男女別ドミトリー</h3>
+        <p>ふるさと納税プランもあります。</p>
+        <dl>
+          <div><dt>1泊＋よるごはん</dt><dd><b>6,000</b>円/人</dd></div>
+        </dl>
+      </div>
+      <div class="price-row">
+        <h3>和室の貸切利用</h3>
+        <p>1泊＋よるごはんの、1部屋の料金です。</p>
+        <dl>
+          <div><dt>1名様</dt><dd><b>6,800</b>円/部屋</dd></div>
+          <div><dt>2名様</dt><dd><b>12,000</b>円/部屋</dd></div>
+          <div><dt>3名様</dt><dd><b>16,500</b>円/部屋</dd></div>
+        </dl>
+      </div>
+      <div class="price-row">
+        <h3>連泊割</h3>
+        <p>2泊以上で、初泊からすべての宿泊日に適用します。</p>
+        <dl>
+          <div><dt>1人1泊あたり</dt><dd><b>500</b>円引き</dd></div>
+        </dl>
+      </div>
+      <div class="price-row">
+        <h3>地酒飲み比べ</h3>
+        <p>3種の地酒に、気仙沼のおつまみが付きます。</p>
+        <dl>
+          <div><dt>各宿泊料金に</dt><dd><b>+1,500</b>円</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section class="section" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="label" lang="en">ACCESS</p>
+    <h2 class="title" id="access-title"><span class="phrase">気仙沼市長磯前林。</span><span class="phrase">ここが、今夜の家</span></h2>
+    <div class="access-grid">
+      <dl class="facts fade">
+        <div><dt>住所</dt><dd>〒988-0224<br><span class="phrase">宮城県気仙沼市</span><span class="phrase">長磯前林55番地3</span></dd></div>
+        <div><dt>電話</dt><dd><a class="link" href="tel:0226257739">0226-25-7739</a></dd></div>
+        <div><dt>メール</dt><dd><a class="link" href="mailto:info@kakehashi0311.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">info@kakehashi0311.com</a></dd></div>
+      </dl>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82%E9%95%B7%E7%A3%AF%E5%89%8D%E6%9E%9755%E7%95%AA%E5%9C%B03&amp;output=embed" title="気仙沼ゲストハウス架け橋の地図" width="600" height="400" loading="lazy"></iframe>
+        <a class="link" href="https://maps.google.com/maps?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82%E9%95%B7%E7%A3%AF%E5%89%8D%E6%9E%9755%E7%95%AA%E5%9C%B03" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label" lang="en">FAQ</p>
+      <h2 class="title" id="faq-title"><span class="phrase">玄関を開ける前に、</span><span class="phrase">知っておきたいこと</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-1">お電話かメールでご連絡ください。前日16:00以降と当日のご希望は、お電話でご相談ください。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">夕食と朝食は付きますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-2">夕食は全プランに付き、朝食の提供はありません。みんなで囲む時間を、大切にしているためです。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">連泊や貸切はできますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-3">どちらもできます。連泊には割引があり、貸切はお問い合わせをいただいてから承ります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最終CTA -->
+<section class="final" aria-labelledby="final-title">
+  <div class="final-photo"><img src="https://images.unsplash.com/photo-1600585256541-2a0d43bc49a6?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1600585256541-2a0d43bc49a6?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1600585256541-2a0d43bc49a6?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width:768px) 100vw, 200vw" width="1600" height="1067" alt="日が暮れていく入り江と、岸に泊まる小さな漁船" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1614104030967-5ca61a54247b?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <svg class="arch" viewBox="0 0 1000 328" aria-hidden="true">
+        <g style="--i:0"><path fill="#cfe4ec" d="M15 317Q14 288 23 262L82 272Q71 294 72 316z"/><path fill="url(#cloth0)" d="M15 317Q14 288 23 262L82 272Q71 294 72 316z"/></g>
+        <g style="--i:1"><path fill="#fbf3e4" d="M28 256Q35 226 53 199L112 224Q90 244 77 267z"/><path fill="url(#cloth1)" d="M28 256Q35 226 53 199L112 224Q90 244 77 267z"/></g>
+        <g style="--i:2"><path fill="#d9a877" d="M61 199Q77 169 104 147L148 175Q127 198 106 217z"/><path fill="url(#cloth2)" d="M61 199Q77 169 104 147L148 175Q127 198 106 217z"/></g>
+        <g style="--i:3"><path fill="#cfe4ec" d="M109 139Q137 117 173 98L214 145Q180 156 158 177z"/><path fill="url(#cloth3)" d="M109 139Q137 117 173 98L214 145Q180 156 158 177z"/></g>
+        <g style="--i:4"><path fill="#a9775a" d="M180 96Q213 75 252 60L282 118Q247 122 217 141z"/><path fill="url(#cloth0)" d="M180 96Q213 75 252 60L282 118Q247 122 217 141z"/></g>
+        <g style="--i:5"><path fill="#fbf3e4" d="M261 56Q301 43 345 31L362 90Q325 96 287 109z"/><path fill="url(#cloth1)" d="M261 56Q301 43 345 31L362 90Q325 96 287 109z"/></g>
+        <g style="--i:6"><path fill="#cfe4ec" d="M353 38Q398 24 447 19L448 79Q410 80 368 89z"/><path fill="url(#cloth2)" d="M353 38Q398 24 447 19L448 79Q410 80 368 89z"/></g>
+        <g style="--i:7"><path fill="#d9a877" d="M457 22Q500 17 545 19L543 77Q500 75 457 82z"/><path fill="url(#cloth3)" d="M457 22Q500 17 545 19L543 77Q500 75 457 82z"/></g>
+        <g style="--i:8"><path fill="#fbf3e4" d="M558 20Q602 24 649 30L627 85Q590 80 549 79z"/><path fill="url(#cloth0)" d="M558 20Q602 24 649 30L627 85Q590 80 549 79z"/></g>
+        <g style="--i:9"><path fill="#a9775a" d="M656 38Q699 43 740 61L713 109Q675 96 639 88z"/><path fill="url(#cloth1)" d="M656 38Q699 43 740 61L713 109Q675 96 639 88z"/></g>
+        <g style="--i:10"><path fill="#cfe4ec" d="M743 63Q787 75 820 98L786 138Q753 122 715 112z"/><path fill="url(#cloth2)" d="M743 63Q787 75 820 98L786 138Q753 122 715 112z"/></g>
+        <g style="--i:11"><path fill="#fbf3e4" d="M827 104Q863 117 893 141L844 174Q820 156 794 139z"/><path fill="url(#cloth3)" d="M827 104Q863 117 893 141L844 174Q820 156 794 139z"/></g>
+        <g style="--i:12"><path fill="#d9a877" d="M897 148Q923 168 942 197L890 220Q873 197 847 178z"/><path fill="url(#cloth0)" d="M897 148Q923 168 942 197L890 220Q873 197 847 178z"/></g>
+        <g style="--i:13"><path fill="#cfe4ec" d="M942 202Q965 226 978 255L913 267Q910 244 897 223z"/><path fill="url(#cloth1)" d="M942 202Q965 226 978 255L913 267Q910 244 897 223z"/></g>
+        <g style="--i:14"><path fill="#fbf3e4" d="M972 261Q986 288 981 318L927 316Q929 294 924 271z"/><path fill="url(#cloth2)" d="M972 261Q986 288 981 318L927 316Q929 294 924 271z"/></g>
+      </svg>
+    <h2 class="final-title" id="final-title"><span class="phrase">ひとりで来ても、</span><br><span class="phrase">気仙沼に囲む食卓がある。</span></h2>
+    <p class="final-text"><span class="phrase">ご予約はお電話で、</span><span class="phrase">ご質問はメールでどうぞ。</span></p>
+    <div class="buttons">
+      <a class="button button-main" href="tel:0226257739">電話で予約する</a>
+      <a class="button" href="mailto:info@kakehashi0311.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-name">気仙沼ゲストハウス架け橋</p>
+    <p>〒988-0224 <span class="phrase">宮城県気仙沼市長磯前林55番地3</span></p>
+    <p><a class="link" href="tel:0226257739">0226-25-7739</a></p>
+    <p><a class="link" href="mailto:info@kakehashi0311.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">info@kakehashi0311.com</a></p>
+    <p class="note">このサイトは気仙沼ゲストハウス架け橋の紹介ページです。写真はイメージです。</p>
+    <p class="credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="fixed-bar"><a href="tel:0226257739">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll(".faq-button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    answer.hidden = true;
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      answer.hidden = open;
+    });
+  });
+  var items = document.querySelectorAll(".fade");
+  var bar = document.querySelector(".fixed-bar");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (item) { item.classList.add("is-visible"); });
+    bar.classList.add("is-shown");
+    return;
+  }
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle("is-shown", !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector(".hero"));
+  // スクロールに合わせたフェードイン
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  items.forEach(function (item) { observer.observe(item); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
